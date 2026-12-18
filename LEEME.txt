@@ -1,0 +1,22 @@
+ZERVA — SITIO WEB
+
+ARCHIVOS
+- index.html: página principal.
+- css/style.css: diseño, colores y adaptación a celular/computadora.
+- js/script.js: menú y controles interactivos.
+
+CÓMO ABRIR EN TU LAPTOP
+1. Extrae la carpeta ZERVA_sitio_web del archivo ZIP.
+2. Abre la carpeta y haz doble clic en index.html.
+3. Se abrirá en tu navegador. Para editar, abre los archivos con un editor de código.
+
+CÓMO PUBLICAR EN EL PROYECTO QUE YA TIENES
+Sube el contenido de esta carpeta a la raíz del mismo proyecto/hosting, conservando las carpetas css y js. Antes de reemplazar archivos publicados, descarga una copia de seguridad. No crees otro proyecto ni cambies el dominio. La publicación exacta depende del servicio que estés usando.
+
+PUBLICACIÓN MANUAL DE PRODUCTOS
+El catálogo está en index.html, dentro de la sección id="aguacate" y el contenedor class="product-grid". Duplica el bloque <article class="product-card">...</article> para cada producto y cambia imagen, nombre, descripción y precio solo cuando los datos estén confirmados.
+
+IMPORTANTE
+- Los datos de contacto heredados del archivo previo se dejaron como estaban; verifica que correo y WhatsApp sean correctos antes de publicar.
+- No se incluyó panel de administración, pagos ni base de datos. El catálogo es manual, como se solicitó.
+- No se declaran certificaciones ni capacidad de exportación no verificadas.
