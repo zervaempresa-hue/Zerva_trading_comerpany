@@ -1,4 +1,4 @@
-# Zerva_trading_comerpany
+# Zerva_trading_company
 sitio web oficial de Zerva trading company
 ZERVA — SITIO WEB
 ZERVA — SITIO WEB
